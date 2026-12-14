@@ -9,3 +9,5 @@
 *.manifest
 /new
 
+
+.retrom-build/

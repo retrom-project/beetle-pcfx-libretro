@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as temporary:
         raise SystemExit("RETROM_CORE_WASM_INVALID")
     if json.loads((extracted / "core.json").read_text())["name"] != core:
         raise SystemExit("RETROM_CORE_ARCHIVE_INVALID")
-    if not (extracted / "license.txt").read_bytes() == (args.output / license_name).read_bytes() == (ROOT / "yabause" / license_name).read_bytes():
+    if not (extracted / "license.txt").read_bytes() == (args.output / license_name).read_bytes() == (ROOT / license_name).read_bytes():
         raise SystemExit("RETROM_CORE_LICENSE_INVALID")
 assets = [{"filename": name, "sizeBytes": (args.output / name).stat().st_size,
            "observedSha256": hashlib.sha256((args.output / name).read_bytes()).hexdigest()} for name in sorted(expected)]

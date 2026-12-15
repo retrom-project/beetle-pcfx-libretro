@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit test for expose-content-io-asyncify.py and built yabause Web artifacts."""
+"""Unit test for expose-content-io-asyncify.py and built beetle-pcfx-libretro Web artifacts."""
 
 from __future__ import annotations
 
